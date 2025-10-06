@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <html lang="en" data-theme="light">
+</html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacation Spots</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+ <script src="script.js"></script>
+<body>
+    
+    <div class="page-wrapper">
+        <header>
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="logo.png" alt="Logo" height="40">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#spots">Spots</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About us</a></li>
+                </ul>
+                <div class="button">
+                    <span>Sign Up</span>
+                </div>
+                <div  class="button" id="addToCartButton"><span>Add to Cart</span></button>
+                </div>
+                <button
+    type="button"
+    data-theme-toggle
+    aria-label="Change to light theme"
+  >Change to light theme (or icon here)</button>
+                
+            </nav>
+        </header>
+
+        <main class="content">
+            <div class="screen active" id="start-screen">
+                <h1>Vacation Spots!</h1>
+                <p>These are our favorite vacation spots: <span class="auto-type"></span></p>
+            </div>
+
+            <div class="spots" id="spots">
+                <h1>Spots</h1>
+                <div class="spots-container"> 
+                    <div class="spot">
+                        <h2>Istanbul</h2> 
+                        <p>Istanbul is Turkey's largest city, uniquely spanning Europe and Asia, 
+                        known for its rich history, stunning landmarks like Hagia Sophia and the Blue Mosque, 
+                        and its blend of Eastern and Western culture.</p>
+                        <img src="spots/istanbul.webp" alt="Istanbul"> 
+                    </div>
+
+                    <div class="spot">
+                        <h2>Kyoto</h2>
+                        <p>Kyoto is Japan's former capital, famous for its 
+                        traditional wooden houses, imperial palaces, and beautiful gardens. 
+                        It's known as the cultural heart of Japan.</p>
+                        <img src="spots/kyoto.webp" alt="Kyoto">
+                    </div>
+
+                    <div class="spot">
+                        <h2>Malmo</h2>
+                        <p>Malmö is Sweden's third-largest city, located in the south of the country. 
+                        It's known for its modern architecture, including the Turning Torso skyscraper, 
+                        and its diverse cultural scene.</p>
+                        <img src="spots/malmo.webp" alt="Malmo">
+                    </div>
+
+                    <div class="spot">
+                        <h2>Ifrane</h2>
+                        <p>Ifrane is a city in the Middle Atlas Mountains of Morocco, 
+                        known as "Little Switzerland" for its alpine-style architecture and clean environment. 
+                        It's a popular resort town with a unique European feel.</p>
+                        <img src="spots/ifrane.webp" alt="Ifrane">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="MoroSpots Logo" class="footer-logo">
+                    <div class="brand-text">
+                        <h3>MoroSpots</h3>
+                        <p class="slogan">The Compass in your Journey</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section social">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section resources">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Google.com</a></li>
+                        <li><a href="#">Uiverse.io</a></li>
+                        <li><a href="#">Wikipedia.com</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section info">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Post Guidelines</a></li>
+                        <li><a href="#">Give feedback</a></li>
+                        <li><a href="#">Report bug</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section legal">
+                    <h4>Details</h4>
+                    <ul>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Cookie policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MoroSpots. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed(".auto-type", {
+            strings: ["Ifrane", "Kyoto", "Malmo", "Istanbul"],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true,
+            backDelay: 1000,
+            startDelay: 500
+        });
+    </script>
+</body>
+</html>
